@@ -1,0 +1,350 @@
+{
+    "analytics": {
+        "total_events": 40,
+        "min_price_usd": 0.0,
+        "max_price_usd": 15.0,
+        "average_price_usd": 1.62,
+        "busiest_place": {
+            "name": "Artisans Asylum",
+            "count": 3
+        },
+        "cheapest_event": {
+            "title": "Free Admission to the Boston Tea Party Ships & Museum on the 253rd Anniversary of the Boston Tea Party",
+            "date_time": "Wednesday, Dec 16, 2026 10:00a",
+            "place": "Tea Party Museum",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        "most_expensive_event": {
+            "title": "Bachata & Salsa Lessons, Dancing & Parties 6 Nights a Week at Havana Club in Cambridge (Everything Under $15)",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/20",
+            "place": "Club Havana",
+            "age_limit": "All Ages",
+            "min_price": 15.0,
+            "max_price": 15.0
+        }
+    },
+    "events": [
+        {
+            "title": "Free Admission to the Boston Tea Party Ships & Museum on the 253rd Anniversary of the Boston Tea Party",
+            "date_time": "Wednesday, Dec 16, 2026 10:00a",
+            "place": "Tea Party Museum",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Blue Gems ABA Hiring Event + FREE Bowling",
+            "date_time": "Wednesday, Dec 16, 2026 4:30p",
+            "place": "Town Line Luxury Lanes",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Hiring Event + Free Bowling! BT & RBT Careers with Blue Gems ABA",
+            "date_time": "Wednesday, Dec 16, 2026 4:30p",
+            "place": "Town Line Luxury Lanes",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "$1 Oysters at Vera's!",
+            "date_time": "Wednesday, Dec 16, 2026 5:00p",
+            "place": "Vera's",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "Free Circuit Hacking Night!",
+            "date_time": "Wednesday, Dec 16, 2026 6:00p",
+            "place": "Artisans Asylum",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Free Screen Print Shop Night",
+            "date_time": "Wednesday, Dec 16, 2026 6:00p",
+            "place": "Artisans Asylum",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Free Circuit Hacking Night!",
+            "date_time": "Wednesday, Dec 16, 2026 6:00p",
+            "place": "Artisans Asylum",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Free Open Mic and Karaoke",
+            "date_time": "Wednesday, Dec 16, 2026 6:00p",
+            "place": "The Jungle",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Greater freedom, flexibility, and peace of mind - Wednesday 7pm meditation class",
+            "date_time": "Wednesday, Dec 16, 2026 7:00p",
+            "place": "Kadampa Meditation Center Boston",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Fresh Goofs: Standup Comedy Show and $4 Drinks",
+            "date_time": "Wednesday, Dec 16, 2026 8:00p",
+            "place": "Goofs Comedy Club",
+            "age_limit": "All Ages",
+            "min_price": 4.0,
+            "max_price": 4.0
+        },
+        {
+            "title": "Free Swing Dance and Lesson",
+            "date_time": "Wednesday, Dec 16, 2026 8:00p",
+            "place": "Odd Fellows Hall",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Stand-Up North End: Free Comedy Show in Boston (Every Wednesday)",
+            "date_time": "Wednesday, Dec 16, 2026 8:00p",
+            "place": "Caffè dello Sport",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "FREE Guestlist – bsmnt – House & Tech House – Weekly Access – Downtown Boston",
+            "date_time": "Wednesday, Dec 16, 2026 10:00p",
+            "place": "bsmnt",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "FREE Guestlist – The Grand – EDM & Hip Hop – Weekly Access – Seaport Boston",
+            "date_time": "Wednesday, Dec 16, 2026 10:00p",
+            "place": "The Grand",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Bachata & Salsa Lessons, Dancing & Parties 6 Nights a Week at Havana Club in Cambridge (Everything Under $15)",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/20",
+            "place": "Club Havana",
+            "age_limit": "All Ages",
+            "min_price": 15.0,
+            "max_price": 15.0
+        },
+        {
+            "title": "Boston Christmas Trees | Open 7 days a week with free parking | Christmas tree delivery available",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/24",
+            "place": "Boston Christmas Trees",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "City of Quincy’s Free Skating Program",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/30",
+            "place": "Quincy Center",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Boston Puppet Free Library",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Boston Puppet Free Library",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Free & discounted tickets to 22 museums, cruises, and other attractions with your Boston Public Library card",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Boston",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Free Admission to the Harvard Art Museums",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Harvard Art Museums",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Where to Find $1 Oysters Around Boston",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Boston",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "$1 Oysters at Publico Street Bistro & Garden",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Publico Street Bistro & Garden",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "Bleacher Bar Fenway: Watch the Red Sox Live for Free",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Bleacher Bar",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Verveine: Gluten Free Cafe & Bakery | Central Square Cambridge",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Verveine",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "$1 Oysters at Viale",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Viale",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "$2 Oysters at Charlie's Kitchen",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Charlie's Kitchen",
+            "age_limit": "All Ages",
+            "min_price": 2.0,
+            "max_price": 2.0
+        },
+        {
+            "title": "Custom House Observation Deck | Free Tour",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Marriott Vacation Club at Custom House",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "$1 Oysters at Russell House Tavern",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Russell House Tavern",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "20+ Free Museums in Boston Including Free Museum Days",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Boston",
+            "age_limit": "20+",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "$5 Bottomless Tea at Abigail's Tea Room | Boston Tea Party Museum",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Boston Tea Party Museum",
+            "age_limit": "All Ages",
+            "min_price": 5.0,
+            "max_price": 5.0
+        },
+        {
+            "title": "$1 Oysters at Bootleg Special",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Bootleg Special",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "$1 Oysters at Yellow Door Taqueria",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Yellow Door Taqueria",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "$1 Oysters at Vera's!",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Vera's",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "Bruce Freeman Rail Trail | Massachusetts",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Bruce Freeman Rail Trail",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "20 Places to Enjoy Free Live Music in Boston for Every Day of the Week",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Boston",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "$1 Oysters at PRB Mon-Thur",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "Petit Robert Bistro",
+            "age_limit": "All Ages",
+            "min_price": 1.0,
+            "max_price": 1.0
+        },
+        {
+            "title": "Free Live Music Every Night of the Week at Burren Somerville",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/31",
+            "place": "The Burren",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        },
+        {
+            "title": "Donate to Toys for Tots at View Boston and Receive $15 Off",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 01/31",
+            "place": "View Boston",
+            "age_limit": "All Ages",
+            "min_price": 15.0,
+            "max_price": 15.0
+        },
+        {
+            "title": "$15 Lunch Special—real BBQ",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 12/17",
+            "place": "439 TREMONT ST",
+            "age_limit": "All Ages",
+            "min_price": 15.0,
+            "max_price": 15.0
+        },
+        {
+            "title": "Red Room at Cafe 939: Free & Cheap Concerts at Berklee College of Music",
+            "date_time": "Wednesday, Dec 16, 2026 goes until 10/31",
+            "place": "Red Room at Cafe 393",
+            "age_limit": "All Ages",
+            "min_price": 0.0,
+            "max_price": 0.0
+        }
+    ]
+}
